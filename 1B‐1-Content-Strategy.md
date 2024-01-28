@@ -40,9 +40,10 @@ A botanist needs a way to find easy and quick learning resources about plants so
 
 2. Footer
 * Contact Information (Email, Address, Contact number)
-* About Us
+* Location
 * Opening hours
 * Copyright Information
+* Facebook
 
 ### Home page
 1. Welcome Message
@@ -55,12 +56,11 @@ A botanist needs a way to find easy and quick learning resources about plants so
 ### Product Page
 1. Fruit Trees.
 2. Small Fruits.
-3. Annuals & Perennials. 
-4. Indoor Plants.
-5. Japanese Maples.
-6. Fertilizers & Soil.
-7. Hedging.
-8. Vegetables.
+3. Indoor Plants.
+4. Japanese Maples.
+5. Fertilizers & Soil.
+6. Hedging.
+7. Vegetables.
 
 ### Sales
 1. Prices.
@@ -74,6 +74,14 @@ A botanist needs a way to find easy and quick learning resources about plants so
 4. Plants for pollinators.
 5. Fruit tree pruning best practice. 
 6. Shrub pruning best practices.
+
+### About Us
+1. Our Story
+2. Our Team
+3. Testimonial 
+4. Reviews 
+
+### Contact Us
 
 
 
