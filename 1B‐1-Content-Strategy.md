@@ -82,6 +82,9 @@ A botanist needs a way to find easy and quick learning resources about plants so
 4. Reviews 
 
 ### Contact Us
+1. Contact Information
+2. Contact form
+
 
 
 
