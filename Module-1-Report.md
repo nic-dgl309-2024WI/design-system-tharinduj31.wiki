@@ -1,9 +1,16 @@
 # Report and project revisions
 ## Tasks
-* Created developer page.
-* Created content strategy including business goal, user persona, needs statement and content outline. 
-* Created a site map.
-* Revised content strategy and site map as per the feedback. 
+
+In the first submission, the following tasks were completed:
+
+* Developer page creation.
+* Content strategy development, including business goals, user personas, needs statements, and content outline.
+* Site map creation.
+
+After receiving feedback on the submission:
+
+* Revised the content strategy.
+* Re-created the site map.
 
 ## Feedback
 * The products listed on the products page do not correspond to the actual products available in the nursery. For instance, indoor plants were listed on the page but are not available for sale in the physical store.
