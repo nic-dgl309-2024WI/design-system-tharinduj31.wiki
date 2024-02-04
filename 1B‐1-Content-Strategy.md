@@ -4,7 +4,7 @@
 * Encourage customers to visit the physical store for a hands-on experience.
 * Prompt users to explore and navigate the website, providing a compelling online experience.
 * Educate customers about the variety of products available.
-* Enhance communication with customers through an FAQ section.
+* Create a gardening community.
 ## User personas
 ### Alex Green
 A 32-year-old environmental consultant who loves living sustainably. Even with a busy job, Alex wants to make the home garden better using eco-friendly tools. With not much time, Alex likes easy solutions and helpful information to balance work and caring for nature.
@@ -33,9 +33,9 @@ A botanist needs a way to find easy and quick learning resources about plants so
 
 ### Universal content
 1. Header
-* Logo 
-* Navigation bar(Home, Products, Sales, Resources,)
-* Facebook and Instagram Icons
+* Logo. 
+* Navigation bar(Home, Products, Sales, Resources, About Us, Contact Us)
+* Facebook Icon.
 
 
 2. Footer
@@ -43,24 +43,23 @@ A botanist needs a way to find easy and quick learning resources about plants so
 * Location
 * Opening hours
 * Copyright Information
-* Facebook
 
 ### Home page
-1. Welcome Message
-1. Seasonal Closure Information
-2. Featured Plants Section
-3. Gift Certificate Promotion
-4. Social Media Feed
-5. Call to Actions (Explore, Gift, Connect, Learn)
+* Welcome message/Seasonal Closure Information – CTA to Facebook page for more information.
+* Products – CTA to product page
+* Gift Certificate Promotion – CTA to Sales page.
+* Resources feed - CTA to Resources page.
+* Small description about nursery- CTA to About us.
 
 ### Product Page
-1. Fruit Trees.
-2. Small Fruits.
-3. Indoor Plants.
-4. Japanese Maples.
-5. Fertilizers & Soil.
-6. Hedging.
-7. Vegetables.
+* CONIFERS.
+* DECIDUOUS.
+* EVERGREEN.
+* GRASSES and BAMBOO.
+* VINES.
+* EDIBLES - FRUIT, NUTS, BERRIES.
+* JAPANESE MAPLES.
+* TREES AND SHRUBS.
 
 ### Sales
 1. Prices.
@@ -82,8 +81,9 @@ A botanist needs a way to find easy and quick learning resources about plants so
 4. Reviews 
 
 ### Contact Us
-1. Contact Information
-2. Contact form
+1. Contact Information.
+2. Opening hours.
+3. Contact form.
 
 
 
