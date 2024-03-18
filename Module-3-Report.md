@@ -23,8 +23,7 @@
 ## Revisions
 
 #### Spacing and Layout
-To ensure content is centered on mobile devices, tables on the typography page have been given equal width, with a scroll bar added for mobile view.
-On the spacing page, content has been formatted to break up by adding line breaks so that each line contains fewer than 60-80 characters. The navigation bar has been fixed by aligning it to the left.The layout on the "About Me" page has been changed.
+Centered content on a color page in mobile view. For the tables on the typography page, I assigned equal width to all tables and added a scroll bar for mobile view. In the spacing page, I broke up content by adding line breaks so that each line has fewer than 60-80 characters. I fixed the navigation bar by aligning it to the left. Additionally, I changed the layout on the "About Me" page by centering list on mobile view and add margins.
 
 #### Wireframes
 The layout style on the Gift Card section has been changed. An example of Breadcrumbs was provided. Additionally, an accordion feature has been added for mobile view. Images have been labeled for easier identification.
